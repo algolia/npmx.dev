@@ -38,7 +38,7 @@
     "@vueuse/core": "^14.1.0",
     "@vueuse/nuxt": "14.1.0",
     "nuxt": "^4.3.0",
-    "nuxt-og-image": "^5.1.13",
+    "nuxt-og-image": "^6.2.5",
     "perfect-debounce": "^2.1.0",
     "sanitize-html": "^2.17.0",
     "semver": "^7.7.3",
